@@ -34,6 +34,15 @@ This project reanalyzes publicly available RNA-seq data from the NCBI Gene Expre
 
 The original GEO series contains additional samples. This reanalysis focuses only on the four poly(A)+ RNA-seq libraries corresponding to the circRBM39 overexpression and control experiment.
 
+## Key results
+
+- Raw reads showed high sequence quality and minimal adapter contamination, so no trimming was required.
+- STAR uniquely mapped approximately 94% of reads across all four samples.
+- featureCounts assigned approximately 80% of input read pairs to genes.
+- PCA showed strong separation between circRBM39 overexpression and Control samples, with PC1 explaining approximately 96% of the variance.
+- RBM39 showed increased gene-level expression in the circRBM39_OE condition (log2 fold change ≈ 1.78).
+- Differential expression results were summarized using PCA, volcano plots, top-gene tables, and a clustered expression heatmap.
+
 ## Workflow
 
 ```mermaid
