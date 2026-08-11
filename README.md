@@ -264,3 +264,9 @@ A dedicated circRNA analysis would require circRNA-specific detection and juncti
 
 This repository demonstrates a reproducible end-to-end bulk RNA-seq workflow including public-data retrieval, quality control, HPC job management, read alignment, gene quantification, differential expression analysis, and visualization.
 
+
+## License
+
+Code and workflow materials in this repository are released under the MIT License. See `LICENSE`.
+
+The original sequencing data are publicly available through NCBI GEO/SRA and remain subject to the terms and attribution requirements of the original data source.
