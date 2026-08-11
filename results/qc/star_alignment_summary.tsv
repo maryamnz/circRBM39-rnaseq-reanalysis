@@ -1,0 +1,5 @@
+run	condition	input_pairs	unique_mapped	unique_percent	multimapped_percent	unmapped_too_short_percent
+SRR32369873	circRBM39_OE	20232480	19046442	94.14	2.35	3.49
+SRR32369874	circRBM39_OE	20339686	19096781	93.89	2.67	3.41
+SRR32369875	Control	20387531	19232611	94.34	2.66	2.98
+SRR32369876	Control	21362728	20159381	94.37	2.74	2.85

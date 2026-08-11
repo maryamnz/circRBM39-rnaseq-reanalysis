@@ -1,0 +1,30 @@
+# Raw sequencing data
+raw_data/
+sra_cache/
+*.fastq
+*.fastq.gz
+*.sra
+
+# Alignment files
+alignment/
+*.bam
+*.bai
+*.sam
+
+# Reference genome and STAR index
+reference/*.fa
+reference/*.fa.gz
+reference/*.gtf
+reference/*.gtf.gz
+reference/STAR_index/
+
+# Large count files
+counts/gene_counts.txt
+
+# SLURM logs
+logs/*
+!logs/.gitkeep
+
+# Temporary/system files
+*.tmp
+.DS_Store

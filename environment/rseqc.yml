@@ -1,0 +1,11 @@
+name: rseqc_env
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.12
+  - rseqc
+  - ucsc-gtftogenepred
+  - ucsc-genepredtobed

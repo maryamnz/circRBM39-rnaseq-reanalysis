@@ -1,0 +1,10 @@
+name: rnaseq_qc
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - fastqc
+  - multiqc
+  - subread

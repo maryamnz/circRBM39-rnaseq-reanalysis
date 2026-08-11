@@ -1,0 +1,12 @@
+software	version	source
+SRA_Toolkit	3.2.1	Rocky_HPC_module
+FastQC	0.12.1	Conda_rnaseq_qc
+MultiQC	1.35	Conda_rnaseq_qc
+STAR	2.7.11b	Rocky_HPC_module
+SAMtools	1.22.1	Rocky_HPC_module
+featureCounts	2.1.1	Conda_rnaseq_qc
+RSeQC	5.05	Conda_rseqc_env
+R	4.5.2	Rocky_HPC_module
+DESeq2	1.50.0	R_package
+ggplot2	4.0.0	R_package
+pheatmap	1.0.13	R_package
