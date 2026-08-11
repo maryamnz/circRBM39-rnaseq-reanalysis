@@ -21,6 +21,19 @@ Sample information is stored in:
 
 Raw FASTQ files are not included in this repository. They can be reproduced from the public SRA accessions using `scripts/01_download.slurm`.
 
+## Data source
+
+This project reanalyzes publicly available RNA-seq data from the NCBI Gene Expression Omnibus (GEO).
+
+- GEO Series: GSE289776
+- BioProject: PRJNA1224764
+- SRA Study: SRP564377
+- Study title: Identification of circRBM39 as a tumor suppressor in breast cancer
+- Cell line analyzed here: MDA-MB-231
+- Conditions analyzed here: circRBM39 overexpression and Control
+
+The original GEO series contains additional samples. This reanalysis focuses only on the four poly(A)+ RNA-seq libraries corresponding to the circRBM39 overexpression and control experiment.
+
 ## Workflow
 
 ```mermaid
