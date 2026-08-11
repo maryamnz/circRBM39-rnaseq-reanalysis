@@ -38,6 +38,7 @@ flowchart TD
     K --> L[Expression heatmap]
 
 
+```
 ## Reference genome
 
 - Genome: human GRCh38 primary assembly
